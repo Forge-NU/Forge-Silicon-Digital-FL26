@@ -1,0 +1,25 @@
+# Pins for serv_btle_soc on the pico2-ice (iCE40UP5K, SG48).
+#
+# Radio pins come from "BTLE Hardware Adaptation/btle_mvp_pico2ice.pcf" with one change:
+# txd_out and rf_rstn are swapped (28 <-> 32).  In the original file rxd_in (31) and
+# txd_out (32) share an I/O tile, which a DDR input and a DDR output cannot do, so
+# place-and-route fails.  rxd_in is not used here (transmit only), but keep the swap if
+# you add the receiver back.  CHECK THE BOARD SCHEMATIC before wiring.
+#
+# Not assigned yet (nextpnr places them anywhere; give them real pins before building
+# for the board): rf_irq, uart_txd, and the 15 ADC pins (adc_comp, adc_sample,
+# adc_strobe, adc_dac[11:0]).
+
+set_io clk_local   35     # 12 MHz from the RP2350 (not used with -DUSE_HFOSC)
+set_io rxclk_in    20     # RXCLK 64 MHz from the SN65LVDS049, global-buffer pin
+set_io txd_out     28     # TXD   (was 32)
+set_io txclk_out   34     # TXCLK
+set_io rf_rstn     32     # RESET (was 28)
+set_io rf_seln     36
+set_io rf_mosi     38
+set_io rf_miso     42
+set_io rf_sclk     43
+
+set_io led_g       39     # RGB LED, dedicated current-sink pins
+set_io led_b       40
+set_io led_r       41

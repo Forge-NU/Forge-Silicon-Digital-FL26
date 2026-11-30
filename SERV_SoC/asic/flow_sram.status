@@ -1,0 +1,42 @@
+2026-11-29 21:37:19  start sram (pid 1618330)
+2026-11-29 21:37:19  innovus: running
+**ERROR: (IMPSP-9099):	Scan chains exist in this design but are not defined for 16.56% flops. Placement and timing QoR can be severely impacted in this case!
+**ERROR: (IMPSP-9099):	Scan chains exist in this design but are not defined for 16.56% flops. Placement and timing QoR can be severely impacted in this case!
+@file 182: puts "Done: reports in pnr/reports_$V, layout database in pnr/outputs_$V/$TOP.db"
+Done: reports in pnr/reports_sram, layout database in pnr/outputs_sram/serv_btle_asic_sram.db
+2026-11-29 21:55:30  innovus: done
+2026-11-29 21:55:30  gds: running
+@file 18: puts "Done: $O/$TOP.gds"
+Done: ../outputs_sram/serv_btle_asic_sram.gds
+2026-11-29 21:56:23  gds: done
+2026-11-29 21:56:23  drc: running
+summary: /Users/Student/rkim/Forge-Silicon-Digital-FL26/SERV_SoC/asic/signoff/drc_sram/serv_btle_asic_sram.sum
+serv_btle_asic_sram.sum:ASCII DRC Error Report  : /Users/Student/rkim/Forge-Silicon-Digital-FL26/SERV_SoC/asic/signoff/drc_sram/serv_btle_asic_sram.drc_errors.ascii
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.3a ................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.3b ................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.3c ................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.4 .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.5 .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.6 .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.7 .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.capm.3b .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.capm.3c .................................. Total Result          0 (         0)
+2026-11-29 21:56:59  drc: done; summary in signoff/drc_sram/serv_btle_asic_sram.sum
+2026-11-29 21:56:59  fill: running
+fill: generating
+gds_snap: 250 XY records moved onto a 5-unit grid
+fill: merging
+fill: done -> pnr/outputs_sram/serv_btle_asic_sram.wFill.gds.gz
+summary: /Users/Student/rkim/Forge-Silicon-Digital-FL26/SERV_SoC/asic/signoff/drc_sram_fill/serv_btle_asic_sram.sum
+serv_btle_asic_sram.sum:ASCII DRC Error Report  : /Users/Student/rkim/Forge-Silicon-Digital-FL26/SERV_SoC/asic/signoff/drc_sram_fill/serv_btle_asic_sram.drc_errors.ascii
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.3a ................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.3b ................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.3c ................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.4 .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.5 .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.6 .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.cap2m.7 .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.capm.3b .................................. Total Result          0 (         0)
+serv_btle_asic_sram.sum:RULECHECK CDR.capm.3c .................................. Total Result          0 (         0)
+2026-11-29 22:00:37  fill: done; final GDS pnr/outputs_sram/serv_btle_asic_sram.wFill.gds.gz, DRC in signoff/drc_sram_fill/
+2026-11-29 22:00:37  finished sram

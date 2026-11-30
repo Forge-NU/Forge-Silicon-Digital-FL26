@@ -1,0 +1,4 @@
+    Hinst Name       Module Name          Inst Count           Total Area
+----------------------------------------------------------------------
+serv_btle_asic                                 18893           341007.577
+  u_periph_u_bb      bb_clkgen                    22              316.130

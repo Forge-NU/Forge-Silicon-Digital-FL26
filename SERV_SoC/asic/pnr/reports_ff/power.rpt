@@ -1,0 +1,308 @@
+
+Power Net Detected:
+        Voltage	    Name
+             0V	    VSS
+           1.8V	    VDD
+             0V	    VSS
+           1.8V	    VDD
+Using Power View: typ_view.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: serv_btle_asic
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Start delay calculation (fullDC) (8 T). (MEM=4039.28)
+Total number of fetched objects 23425
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 23660,  99.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4093.08 CPU=0:00:12.6 REAL=0:00:02.0)
+End delay calculation (fullDC). (MEM=4093.08 CPU=0:00:13.8 REAL=0:00:02.0)
+Save waveform /Users/Student/rkim/Forge-Silicon-Digital-FL26/SERV_SoC/asic/pnr/work_ff/innovus_temp_1618357_8cb99fda-5dea-4333-b289-bff03e792770_Iota.coe.neu.edu_rkim_qpmCCk/.AAE_MbS7Ni/.AAE_1618357_8cb99fda-5dea-4333-b289-bff03e792770/waveform.data...
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4100.2M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.8, REAL = 0:00:00.0, MEM = 4100.4M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (8 T). (MEM=4169.55)
+Glitch Analysis: View typ_view -- Total Number of Nets Skipped = 250. 
+Glitch Analysis: View typ_view -- Total Number of Nets Analyzed = 23425. 
+Total number of fetched objects 23425
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 23660,  0.1 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4198.52 CPU=0:00:00.9 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=4198.52 CPU=0:00:01.0 REAL=0:00:00.0)
+Load RC corner of view typ_view
+
+Begin Power Analysis
+
+             0V	    VSS
+           1.8V	    VDD
+
+Begin Processing Timing Library for Power Calculation
+
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=4168.58MB/10267.58MB/4354.09MB)
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=4168.58MB/10267.58MB/4354.09MB)
+
+Begin Processing Timing Window Data for Power Calculation
+
+rxclk(64MHz) CK: assigning clock rxclk to net rxclk_in
+bb_clk(16MHz) CK: assigning clock bb_clk to net u_periph_bb_clk
+CK: assigning clock bb_clk to net FE_OFN0_u_periph_bb_clk
+CK: assigning clock bb_clk to net FE_OFN11_n
+CK: assigning clock bb_clk to net FE_OFN19_n
+CK: assigning clock bb_clk to net FE_OFN21_u_periph_bb_clk
+CK: assigning clock bb_clk to net FE_OFN23_u_periph_bb_clk
+clk(12MHz) CK: assigning clock clk to net clk
+** INFO:  (VOLTUS_POWR-2054): Setting default frequency to the dominant frequency 12MHz.
+
+	To force set default frequency/period. Use either of the following command options:
+		set_power_analysis_mode        -default_frequency <frequency value>
+		set_default_switching_activity -period            <period value>.
+
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=4182.69MB/10787.62MB/4354.09MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=4182.82MB/10787.62MB/4354.09MB)
+
+Begin Processing Signal Activity
+
+
+Starting Levelizing
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT)
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 10%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 20%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 30%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 40%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 50%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 60%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 70%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 80%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 90%
+
+Finished Levelizing
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT)
+
+Starting Activity Propagation
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT)
+** INFO:  (VOLTUS_POWR-1356): No default input activity has been set. Defaulting to 0.2.
+Use 'set_default_switching_activity -input_activity' command to change the default activity value.
+
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 10%
+2026-Nov-29 21:57:16 (2026-Nov-30 02:57:16 GMT): 20%
+
+Finished Activity Propagation
+2026-Nov-29 21:57:17 (2026-Nov-30 02:57:17 GMT)
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:01, mem(process/total/peak)=4184.06MB/10787.62MB/4354.09MB)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 0
+      # of cell(s) missing leakage table: 0
+      ----------------------------------------------------------
+
+
+
+Starting Calculating power
+2026-Nov-29 21:57:17 (2026-Nov-30 02:57:17 GMT)
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 10%
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 20%
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 30%
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 40%
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 50%
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 60%
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 70%
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 80%
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT): 90%
+
+Finished Calculating power
+2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:04, real=0:00:01, mem(process/total/peak)=4195.53MB/10875.65MB/4354.09MB)
+
+Begin Processing User Attributes
+
+Begin Processing set_power
+Ended Processing set_power: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=4195.53MB/10875.65MB/4354.09MB)
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=4195.53MB/10875.65MB/4354.09MB)
+
+Ended Power Analysis: (cpu=0:00:06, real=0:00:03, mem(process/total/peak)=4195.53MB/10875.65MB/4354.09MB)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=4195.66MB/10875.65MB/4354.09MB)
+Begin Static Power Report Generation
+*----------------------------------------------------------------------------------------
+*	Innovus 26.10-p003_1 (64bit) 06/17/2026 14:23 (Linux 4.18.0-305.el8.x86_64)
+*	
+*
+* 	Date & Time:	2026-Nov-29 21:57:18 (2026-Nov-30 02:57:18 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: serv_btle_asic
+*
+*	Liberty Libraries used:
+*	        typ_view: /Users/Student/rkim/.local/share/forge-silicon/pdks/sky130_scl_9T_0.1.2/sky130_scl_9T/lib/sky130_tt_1.8_25_nldm.lib.gz
+*
+*	Parasitic Files used:
+*
+*       Power View : typ_view
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs
+*
+*       report_power
+*
+-----------------------------------------------------------------------------------------
+  11 instances have no static power
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_11 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_10 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_9 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_8 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_7 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_6 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_5 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_4 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_3 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_2 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+** WARN:  (VOLTUS_POWR-2152): Instance DIODE_1 (ANTENNA) has no static power. This might be because either the duty cycle and activity of all the connected nets
+is 0 or the instance is connected to power off rails. If this is not the expected behaviour and static power is required, ensure that the instance is connected
+to power on rails and that the duty cycle and activity of at least one net is not 0.
+
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        3.21300380 	   67.5236%
+Total Switching Power:       1.52947878 	   32.1431%
+Total Leakage Power:         0.01585754 	    0.3333%
+Total Power:                 4.75834013
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         2.602      0.1392     0.01055       2.752       57.83
+Macro                                  0           0           0           0           0
+IO                                     0           0           0           0           0
+Combinational                     0.4122      0.6194    0.005157       1.037       21.79
+Clock (Combinational)             0.1989      0.7709   0.0001489      0.9699       20.38
+Clock (Sequential)                     0           0           0           0           0
+-----------------------------------------------------------------------------------------
+Total                              3.213       1.529     0.01586       4.758         100
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       1.8      3.213       1.529     0.01586       4.758         100
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+bb_clk                          0.007144     0.02416   4.473e-06     0.03131      0.6579
+rxclk                            0.02467      0.0806   5.292e-06      0.1053       2.212
+clk                                0.167      0.6662   0.0001392      0.8333       17.51
+-----------------------------------------------------------------------------------------
+Total                             0.1989      0.7709   0.0001489      0.9699       20.38
+-----------------------------------------------------------------------------------------
+Clock: bb_clk
+Clock Period: 0.062500 usec 
+Clock Toggle Rate:    32.0000 Mhz 
+Clock Static Probability:  0.5000
+  
+Clock: rxclk
+Clock Period: 0.015625 usec 
+Clock Toggle Rate:   128.0000 Mhz 
+Clock Static Probability:  0.5000
+  
+Clock: clk
+Clock Period: 0.083333 usec 
+Clock Toggle Rate:    24.0001 Mhz 
+Clock Static Probability:  0.5000
+  
+ 
+ 
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*              Highest Average Power:       CTS_ccl_a_buf_00002 (CLKBUFX8):          0.03112
+*              Highest Leakage Power: u_periph_u_adc_fsm_result_reg[0] (SDFFRX1):        2.865e-06
+*                Total Cap:      2.77278e-10 F
+*                Total instances in design: 18893
+*                Total instances in design with no power:    11
+*                Total instances in design with no activty:    11
+
+*                Total Fillers and Decap:    11
+-----------------------------------------------------------------------------------------
+ 
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 11 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=4202.09MB/10875.65MB/4354.09MB)
+
