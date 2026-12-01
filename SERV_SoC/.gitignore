@@ -10,11 +10,15 @@ sim/build*/
 fpga/build*/
 asic/sim/build*/
 
-# tool work folders, databases, netlists, layouts
+# tool work folders
 asic/synth/work_*/
-asic/synth/outputs_*/
 asic/pnr/work_*/
-asic/pnr/outputs_*/
+
+# Design outputs ARE kept (netlists, SDC, layouts, DEF, SDF, final Innovus database);
+# only Innovus's intermediate restart checkpoints are left out.
+asic/pnr/outputs_*/place.db/
+asic/pnr/outputs_*/cts.db/
+asic/pnr/outputs_*/route.db/
 asic/signoff/fill_*/
 asic/flow_*.out
 
@@ -24,4 +28,4 @@ asic/signoff/drc_*/.*
 !asic/signoff/drc_*/*.sum
 
 # Kept on purpose: asic/rtl/fw_rom.v (generated, but Genus reads it), synth/pnr reports,
-# DRC summaries, asic/flow_*.status.
+# synth/pnr outputs, DRC summaries, asic/flow_*.status.
